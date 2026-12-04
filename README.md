@@ -6,7 +6,7 @@
 
 [App Store](https://apps.apple.com/kr/app/id6828335335) · [Google Play](https://play.google.com/store/apps/details?id=com.idolattention.hanabi) · [소개 웹](https://hanabiapp.com)
 
-Live2D 캐릭터 「유이」와 일본어로 말하고 대화가 끝나면 고칠 문장을 복습하는 학습 앱입니다. 소프트웨어 마에스트로 17기 프로젝트로 2026년 11월 3일 iOS와 Android에 공개했고 지금은 1.0.6판이 나가 있습니다. 공개 한 달 만인 12월 4일까지 6,874명이 가입했습니다(점검·심사·개발 계정 제외).
+Live2D 캐릭터 「유이」와 일본어로 말하고 대화가 끝나면 고칠 문장을 복습하는 학습 앱입니다. 소프트웨어 마에스트로 17기 프로젝트로 2026년 11월 3일 iOS와 Android에 공개했고 지금은 1.0.6판이 나가 있습니다. 공개 한 달 만인 12월 4일까지 6,874명이 가입했습니다(점검·심사·개발 계정 제외). 하루 이용자(DAU)는 11월 26일에 1,464명으로 가장 많았습니다.
 
 <p>
   <img src="assets/01_hero_home_v3.jpg" width="24%" alt="홈 화면">
